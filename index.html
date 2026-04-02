@@ -1,40 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luke Macfarlane - CBN News</title>
-    <style>
-        body { font-family: Arial, sans-serif; color: #333; }
-        header { background-color: navy; color: white; padding: 10px 0; text-align: center; }
-        nav { display: flex; justify-content: center; gap: 20px; }
-        .banner { background-color: red; color: white; padding: 10px; text-align: center; }
-        .sidebar { width: 25%; float: right; padding: 20px; }
-        .content { width: 70%; float: left; padding: 20px; }
-        footer { clear: both; text-align: center; padding: 10px; background-color: navy; color: white; }
-        @media (max-width: 768px) {
-            .sidebar, .content { width: 100%; float: none; }
-        }
-    </style>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Global Entertainment News | Luke Macfarlane</title>
+
+<meta name="description" content="Entertainment and fashion news featuring Luke Macfarlane including magazine cover stories and industry updates from January 2026 to April 2026.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+background:#f5f5f5;
+font-family:Inter, sans-serif;
+color:#222;
+}
+
+header{
+background:white;
+padding:40px;
+text-align:center;
+border-bottom:1px solid #eee;
+}
+
+header h1{
+font-family:"Playfair Display",serif;
+letter-spacing:6px;
+font-size:42px;
+margin:0;
+}
+
+header p{
+color:#777;
+margin-top:10px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:30px;
+}
+
+.cover{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+align-items:center;
+margin-bottom:60px;
+}
+
+.cover img{
+width:360px;
+border-radius:8px;
+box-shadow:0 10px 35px rgba(0,0,0,0.15);
+}
+
+.cover-text{
+flex:1;
+}
+
+.cover-text h2{
+font-family:"Playfair Display",serif;
+font-size:32px;
+margin-top:0;
+}
+
+.news-title{
+font-family:"Playfair Display",serif;
+font-size:30px;
+margin-bottom:20px;
+}
+
+.news-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.news-card{
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:.2s;
+}
+
+.news-card:hover{
+transform:translateY(-5px);
+}
+
+.news-card h3{
+margin-top:0;
+font-family:"Playfair Display",serif;
+}
+
+.date{
+font-size:12px;
+color:#888;
+margin-bottom:10px;
+}
+
+footer{
+margin-top:70px;
+background:white;
+padding:25px;
+text-align:center;
+color:#666;
+border-top:1px solid #eee;
+}
+
+@media(max-width:700px){
+
+.cover{
+flex-direction:column;
+text-align:center;
+}
+
+.cover img{
+width:90%;
+}
+
+}
+
+</style>
 </head>
+
 <body>
-    <header>
-        <h1>CBN News</h1>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-            <a href="#">Trending</a>
-        </nav>
-    </header>
-    <div class="banner">
-        <h2>Breaking News: Luke Macfarlane Takes the Stage!</h2>
-    </div>
-    <div class="content">
-        <h2>Luke Macfarlane's Performance Highlights</h2>
-        <p>Details about Luke's recent performance...</p>
-    </div>
-    <div class="sidebar">
+
+<header>
+<h1>GLOBAL ENTERTAINMENT NEWS</h1>
+<p>Film • Fashion • Culture</p>
+</header>
+
+<div class="container">
+
+<section class="cover">
+
+<!-- Hosted image so only one file is needed -->
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=1200" alt="Magazine Cover">
+
+<div class="cover-text">
+
+<h2>Cover Feature — April 2026</h2>
+
+<h3>Luke Macfarlane Appears on Vogue Slovenia</h3>
+
+<p>
+Actor Luke Macfarlane appears on the April 2026 cover of Vogue Slovenia,
+marking a major editorial collaboration with the European fashion magazine.
+The photoshoot was produced in Ljubljana and focuses on minimalist styling
+and cinematic portrait photography.
+</p>
+
+<p>
+The feature highlights his expanding presence in fashion editorials
+and international media projects throughout early 2026.
+</p>
+
+</div>
+
+</section>
+
+<h2 class="news-title">Latest News</h2>
+
+<div id="news" class="news-grid"></div>
+
+</div>
+
+<footer>
+Entertainment News Blog — 2026
+</footer>
+
+<script>
+
+const news=[
+
+{
+date:"02 April 2026",
+title:"Vogue Slovenia Cover Appearance",
+text:"Luke Macfarlane appears on the cover of Vogue Slovenia in a fashion editorial photographed in Ljubljana."
+},
+
+{
+date:"28 March 2026",
+title:"European Fashion Collaboration",
+text:"The actor collaborates with photographers across Slovenia and Italy on a minimalist menswear editorial."
+},
+
+{
+date:"14 March 2026",
+title:"Television Guest Appearance",
+text:"Macfarlane appears in a guest role introducing a new character that quickly attracted audience attention."
+},
+
+{
+date:"10 February 2026",
+title:"Independent Film Discussions",
+text:"Industry sources suggest the actor is exploring new independent film opportunities scheduled later in 2026."
+},
+
+{
+date:"21 January 2026",
+title:"Career Interview",
+text:"Macfarlane discusses balancing acting projects with international collaborations."
+},
+
+{
+date:"05 January 2026",
+title:"New Year Creative Direction",
+text:"The actor begins 2026 focusing on global media opportunities across television, film and fashion."
+}
+
+];
+
+const container=document.getElementById("news");
+
+news.forEach(article=>{
+
+const card=document.createElement("div");
+
+card.className="news-card";
+
+card.innerHTML=`
+<div class="date">${article.date}</div>
+<h3>${article.title}</h3>
+<p>${article.text}</p>
+`;
+
+container.appendChild(card);
+
+});
+
+</script>
+
+</body>
+</html>    <div class="sidebar">
         <h3>Trending Stories</h3>
         <ul>
             <li><a href="#">Story 1</a></li>
